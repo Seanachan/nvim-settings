@@ -52,6 +52,14 @@ machine before the config works fully.
 | Tool | Why |
 | --- | --- |
 | `kitty` terminal | `vim-kitty-navigator` `<C-h/j/k/l>` window nav (auto-skipped elsewhere) |
+| `uv` + Python **3.13+** | `colab.nvim` builds its sidecar with `uv sync` |
+| `jupytext` (CLI) | `jupytext.nvim` edits `.ipynb` as `py:percent` |
+| `pynvim`, `jupyter_client`, `ipykernel` | `molten-nvim` remote plugin (runs cells; `:UpdateRemotePlugins` runs on install) |
+
+### Notebooks (Colab) — optional
+
+`colab.nvim` runs cells on Google Colab through `molten-nvim`. First time: `:ColabLogin`,
+then `:ColabNew` (T4 by default); `:ColabDoctor` checks the setup.
 
 ### Quick install
 
@@ -61,6 +69,8 @@ machine before the config works fully.
 brew install neovim git node ripgrep fd
 brew install --cask font-jetbrains-mono-nerd-font   # any Nerd Font
 brew install --cask skim                            # LaTeX preview (optional)
+pip install jupytext                                # edit .ipynb files (optional)
+pip install pynvim jupyter_client ipykernel         # run notebook cells via molten-nvim (optional)
 brew install --cask mactex-no-gui                   # LaTeX engine (optional, large)
 ```
 
