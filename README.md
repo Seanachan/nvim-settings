@@ -90,6 +90,25 @@ sudo apt install neovim git build-essential nodejs npm ripgrep fd-find unzip cur
 LSP servers, formatters, and linters themselves are installed automatically by
 Mason on first launch — they are NOT in this table.
 
+## Keymaps
+
+Leader is `Space`. All keymaps are Normal mode.
+
+### Buffer tabs (bufferline)
+
+Each open file shows as a tab at the top, numbered by position.
+
+| Key | Action |
+| --- | --- |
+| `<S-h>` / `<S-l>` | Previous / next buffer (replaces the built-in `H`/`L` screen motions) |
+| `<leader>1` … `<leader>9` | Go to buffer N (the number shown on the tab) |
+| `<leader>bp` | Pick a buffer by letter |
+| `<leader>bd` | Delete the current buffer |
+| `<leader>bo` | Close all other buffers |
+
+Buffers with unsaved changes are never closed: you get `E89`. Save with `:w` first,
+or force it with `:bd!`.
+
 ## Layout
 
 ```
